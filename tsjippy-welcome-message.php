@@ -5,7 +5,7 @@ namespace TSJIPPY\WELCOMEMESSAGE;
 /**
  * Plugin Name:          Tsjippy Welcome Message
  * Description:          This plugin adds a welcome message in a popup for new users
- * Version:              10.7.6
+ * Version:              10.7.7
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
